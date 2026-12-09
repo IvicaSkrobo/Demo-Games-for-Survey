@@ -1,0 +1,155 @@
+[
+  {
+    "name": "cashout",
+    "label": "cashout \u00b7 Gamio win",
+    "durationSeconds": 0.678,
+    "files": {
+      "opus": "/sounds/gamio/production/game-sounds.f90b723fbfbc589d.opus",
+      "m4a": "/sounds/gamio/production/game-sounds.86c13f128c29f39f.m4a"
+    },
+    "bytes": {
+      "opus": 156244,
+      "m4a": 215522
+    },
+    "spriteRegion": {
+      "startMs": 18293,
+      "durationMs": 678
+    }
+  },
+  {
+    "name": "death",
+    "label": "death \u00b7 Gamio lose",
+    "durationSeconds": 0.381,
+    "files": {
+      "opus": "/sounds/gamio/production/game-sounds.f90b723fbfbc589d.opus",
+      "m4a": "/sounds/gamio/production/game-sounds.86c13f128c29f39f.m4a"
+    },
+    "bytes": {
+      "opus": 156244,
+      "m4a": 215522
+    },
+    "spriteRegion": {
+      "startMs": 17141,
+      "durationMs": 381
+    }
+  },
+  {
+    "name": "multiplier",
+    "label": "multiplier \u00b7 Gamio 12x note",
+    "durationSeconds": 1.568,
+    "files": {
+      "opus": "/sounds/gamio/production/game-sounds.f90b723fbfbc589d.opus",
+      "m4a": "/sounds/gamio/production/game-sounds.86c13f128c29f39f.m4a"
+    },
+    "bytes": {
+      "opus": 156244,
+      "m4a": 215522
+    },
+    "spriteRegion": {
+      "startMs": 2657,
+      "durationMs": 1568
+    }
+  },
+  {
+    "name": "rebound-vanja-original",
+    "label": "rebound \u00b7 Vanja Circle-B original",
+    "durationSeconds": 0.271,
+    "files": {
+      "opus": "/sounds/gamio/production/game-sounds.f90b723fbfbc589d.opus",
+      "m4a": "/sounds/gamio/production/game-sounds.86c13f128c29f39f.m4a"
+    },
+    "bytes": {
+      "opus": 156244,
+      "m4a": 215522
+    },
+    "spriteRegion": {
+      "startMs": 17772,
+      "durationMs": 271
+    }
+  },
+  {
+    "name": "menu-click",
+    "label": "menu click \u00b7 Gamio",
+    "durationSeconds": 0.256,
+    "files": {
+      "opus": "/sounds/gamio/production/game-sounds.f90b723fbfbc589d.opus",
+      "m4a": "/sounds/gamio/production/game-sounds.86c13f128c29f39f.m4a"
+    },
+    "bytes": {
+      "opus": 156244,
+      "m4a": 215522
+    },
+    "spriteRegion": {
+      "startMs": 12863,
+      "durationMs": 256
+    }
+  },
+  {
+    "name": "bet-click",
+    "label": "bet click \u00b7 Gamio",
+    "durationSeconds": 0.192,
+    "files": {
+      "opus": "/sounds/gamio/production/game-sounds.f90b723fbfbc589d.opus",
+      "m4a": "/sounds/gamio/production/game-sounds.86c13f128c29f39f.m4a"
+    },
+    "bytes": {
+      "opus": 156244,
+      "m4a": 215522
+    },
+    "spriteRegion": {
+      "startMs": 12421,
+      "durationMs": 192
+    }
+  },
+  {
+    "name": "launch",
+    "label": "launch \u00b7 Gamio ball pop",
+    "durationSeconds": 0.277,
+    "files": {
+      "opus": "/sounds/gamio/production/game-sounds.f90b723fbfbc589d.opus",
+      "m4a": "/sounds/gamio/production/game-sounds.86c13f128c29f39f.m4a"
+    },
+    "bytes": {
+      "opus": 156244,
+      "m4a": 215522
+    },
+    "spriteRegion": {
+      "startMs": 11894,
+      "durationMs": 277
+    }
+  },
+  {
+    "name": "classic-enter",
+    "label": "Classic entry \u00b7 Gamio",
+    "durationSeconds": 1.506,
+    "files": {
+      "opus": "/sounds/gamio/production/game-sounds.f90b723fbfbc589d.opus",
+      "m4a": "/sounds/gamio/production/game-sounds.86c13f128c29f39f.m4a"
+    },
+    "bytes": {
+      "opus": 156244,
+      "m4a": 215522
+    },
+    "spriteRegion": {
+      "startMs": 13369,
+      "durationMs": 1506
+    }
+  },
+  {
+    "name": "daredevil-enter",
+    "label": "Daredevil entry \u00b7 Gamio",
+    "durationSeconds": 1.766,
+    "files": {
+      "opus": "/sounds/gamio/production/game-sounds.f90b723fbfbc589d.opus",
+      "m4a": "/sounds/gamio/production/game-sounds.86c13f128c29f39f.m4a"
+    },
+    "bytes": {
+      "opus": 156244,
+      "m4a": 215522
+    },
+    "spriteRegion": {
+      "startMs": 15125,
+      "durationMs": 1766
+    }
+  }
+]

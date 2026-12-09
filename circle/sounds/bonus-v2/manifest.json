@@ -1,0 +1,433 @@
+[
+  {
+    "name": "collect",
+    "durationSeconds": 0.48,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "Ee25jwoFZv432ybrGTfM",
+    "prompt": "Single soft water drop plip, gentle, short, close-mic",
+    "identityCorrelation": 0.999993,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/collect.wav",
+      "opus": "/sounds/bonus-v2/opus/collect.opus",
+      "m4a": "/sounds/bonus-v2/m4a/collect.m4a"
+    },
+    "bytes": {
+      "wav": 92238,
+      "opus": 5539,
+      "m4a": 8975
+    },
+    "sha256": {
+      "wav": "40b9de696634631b8989798156079441c36d725e5ec418b14a811a692d4bfc38",
+      "opus": "041533bf97df34005bd079ed28be5461df099685219fcb3aadc8093eeba5b792",
+      "m4a": "8617972bcc327d16130e59338ac0dca1502b7b82813be0970790a3190358c7fd"
+    },
+    "playback": {
+      "gain": 0.6,
+      "rate": 0.8
+    }
+  },
+  {
+    "name": "bonus-win",
+    "durationSeconds": 3.0,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "cy6XDPfWhybiUHFlGop8",
+    "prompt": "Magical big win reward, soft swelling chord with glittering chimes and a satisfying final ding, uplifting but not harsh, short",
+    "identityCorrelation": 1.0,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/bonus-win.wav",
+      "opus": "/sounds/bonus-v2/opus/bonus-win.opus",
+      "m4a": "/sounds/bonus-v2/m4a/bonus-win.m4a"
+    },
+    "bytes": {
+      "wav": 576078,
+      "opus": 38210,
+      "m4a": 49585
+    },
+    "sha256": {
+      "wav": "7414eb8b25ed3c00a9bcf43e1c751f7b7b2a2cfb83bcb5fd9f879f0a9176502a",
+      "opus": "833bcd721aa68a7b270731ee2fa005cafe9b7fe5515a86474c4c40f000da6558",
+      "m4a": "84988832c55adaa53d2603fcce34b505516da11bab4a76ca2a5ccf051f109f4f"
+    },
+    "playback": {
+      "gain": 1.0
+    }
+  },
+  {
+    "name": "milestone",
+    "durationSeconds": 4.0,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "QNxBWBirPBL6llNj0peL",
+    "prompt": "Short warm rising four note bell chime arpeggio, gentle and triumphant",
+    "identityCorrelation": 1.0,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/milestone.wav",
+      "opus": "/sounds/bonus-v2/opus/milestone.opus",
+      "m4a": "/sounds/bonus-v2/m4a/milestone.m4a"
+    },
+    "bytes": {
+      "wav": 768078,
+      "opus": 61351,
+      "m4a": 65553
+    },
+    "sha256": {
+      "wav": "6d68dc464c20cc82df2b993a7ceb83786e9e455a3a1f7ca350904d8786aa65ba",
+      "opus": "7d60351b90de2e951f60e489cbaaa35a74570fa4513c646cacac59f7923ee6d7",
+      "m4a": "705dce36848fe057c6b8606da1faf664fd2e8cfa68d70bc1c7d04ea9553b0bbe"
+    },
+    "playback": {
+      "gain": 0.6,
+      "maxDur": 2.5
+    }
+  },
+  {
+    "name": "star-pop",
+    "durationSeconds": 2.0,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "omidjfzYtCN6657RaIe8",
+    "prompt": "Gentle magical pop with a short glassy twinkle, warm and round",
+    "identityCorrelation": 1.0,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/star-pop.wav",
+      "opus": "/sounds/bonus-v2/opus/star-pop.opus",
+      "m4a": "/sounds/bonus-v2/m4a/star-pop.m4a"
+    },
+    "bytes": {
+      "wav": 384078,
+      "opus": 27188,
+      "m4a": 33104
+    },
+    "sha256": {
+      "wav": "a8320a105078e2d4ce3e0f0b96cb541aa48fc737fbc5b430a51e197b877f4fac",
+      "opus": "a194bb5dd1a8ec05a68b66e338c4a157f4bcc27d449f533bc9076fd4e890bb8a",
+      "m4a": "5bdf62a24d994eb79ec874bf39fc79616bf80a1e0bddf6fd65429e4263044a33"
+    },
+    "playback": {
+      "gain": 0.7
+    }
+  },
+  {
+    "name": "star-tick",
+    "durationSeconds": 0.6,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "e8QnI8W8yMeeBv4aRnI9",
+    "prompt": "Tiny soft dull tick of a star bumping a surface, muted dusty tap with a faint dim sparkle, gentle, slightly negative",
+    "identityCorrelation": 1.0,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/star-tick.wav",
+      "opus": "/sounds/bonus-v2/opus/star-tick.opus",
+      "m4a": "/sounds/bonus-v2/m4a/star-tick.m4a"
+    },
+    "bytes": {
+      "wav": 115278,
+      "opus": 6597,
+      "m4a": 10473
+    },
+    "sha256": {
+      "wav": "2f029fe28b2ac3885b2c47125948bbe9e9b880ca22a1fb70423d88c94f1e9f69",
+      "opus": "2ca17c7d66e8a30b177d18048152fc61d906c712f591d99f2e6708e24afb76f0",
+      "m4a": "7c8cf9712e8825c9b810adf65c313ea4139f971cb6ff377b985ac915a6223de4"
+    },
+    "playback": {
+      "gain": 0.45,
+      "maxDur": 0.8
+    }
+  },
+  {
+    "name": "star-travel",
+    "durationSeconds": 4.0,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "VxIWkFN4TARnOPiTrk36",
+    "prompt": "Gentle steady twinkling of tiny star sparkles, soft random glittering with no pitch slide, no sweep, calm",
+    "identityCorrelation": 1.0,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/star-travel.wav",
+      "opus": "/sounds/bonus-v2/opus/star-travel.opus",
+      "m4a": "/sounds/bonus-v2/m4a/star-travel.m4a"
+    },
+    "bytes": {
+      "wav": 768078,
+      "opus": 46604,
+      "m4a": 65951
+    },
+    "sha256": {
+      "wav": "b15a9c8b9f4700e08b120984ae8e745667505d10f3af524dfc9813a6c32185e4",
+      "opus": "c8f680fe5a22898550f104190525553c495d5ed89cd340d52937b636b61f1492",
+      "m4a": "16d75e8ae6f56b7f46989a4d0acf0b638085e604b581c1e1aefe644f739fcafa"
+    },
+    "playback": {
+      "gain": 0.6
+    }
+  },
+  {
+    "name": "shield-loop",
+    "durationSeconds": 4.0,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": true,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "qNWRGZa42DNCargaAdHY",
+    "prompt": "A continuous magical protective shield surrounding a small star. Selected variation #4.",
+    "identityCorrelation": 0.999999,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/shield-loop.wav",
+      "opus": "/sounds/bonus-v2/opus/shield-loop.opus",
+      "m4a": "/sounds/bonus-v2/m4a/shield-loop.m4a"
+    },
+    "bytes": {
+      "wav": 768078,
+      "opus": 47790,
+      "m4a": 66014
+    },
+    "sha256": {
+      "wav": "1e4e3dab87f5b9ee5057934b5643d56ff5b47a0a4e01dc398ae7790a480e2f47",
+      "opus": "55b561833459cf881ea27e9d74220fee314105aa2f031802fb578e98019db569",
+      "m4a": "1e89c1f158cac57546d28591fbccbd1d7f3bead5fdcae8ff3f59f392f1cc7894"
+    },
+    "playback": {
+      "gain": 0.35
+    }
+  },
+  {
+    "name": "fx-clear",
+    "durationSeconds": 3.0,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "Whdt179T7aOoTnxVU82M",
+    "prompt": "Soft rising three note success chime, board cleared",
+    "identityCorrelation": 1.0,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/fx-clear.wav",
+      "opus": "/sounds/bonus-v2/opus/fx-clear.opus",
+      "m4a": "/sounds/bonus-v2/m4a/fx-clear.m4a"
+    },
+    "bytes": {
+      "wav": 576078,
+      "opus": 42138,
+      "m4a": 49268
+    },
+    "sha256": {
+      "wav": "332044f17dadbe9c3ab80516b68a75ee85730203286dd1eed80b4d6281bf8cb4",
+      "opus": "33a00ad2e610a00ed141c151d45e596da1725b75f7dd8a8d83b3255f295aed17",
+      "m4a": "5c8c6e726db9db9fc9f510a6ea70c304e145861e4166b7ced2b172d8a7fa638e"
+    },
+    "playback": {
+      "gain": 0.6,
+      "maxDur": 1.5
+    }
+  },
+  {
+    "name": "fx-expire",
+    "durationSeconds": 0.8,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "QS1kP5YB8BWOt6NvdUoZ",
+    "prompt": "Very short soft soap bubble pop, a tiny gentle airy pop, quick and dry, no tone, no hum, no sustain",
+    "identityCorrelation": 1.0,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/fx-expire.wav",
+      "opus": "/sounds/bonus-v2/opus/fx-expire.opus",
+      "m4a": "/sounds/bonus-v2/m4a/fx-expire.m4a"
+    },
+    "bytes": {
+      "wav": 153678,
+      "opus": 8627,
+      "m4a": 14659
+    },
+    "sha256": {
+      "wav": "411eea4aa11d8354a00d8133b05b090fdd8c96a24b13f5334b7b7e6196e0ab69",
+      "opus": "c9acf4e5228c9582eb4375631bc47e4880144051e575869902fa64f26f8ad03a",
+      "m4a": "29215c45dd5a162a0546302917b6ccea2018386f742d1422eaf47debe0987092"
+    },
+    "playback": {
+      "gain": 0.6,
+      "maxDur": 1.5
+    }
+  },
+  {
+    "name": "fx-extra",
+    "durationSeconds": 3.0,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "5Li24LbhtoBsX7jjat70",
+    "prompt": "Soft three note rising magical chime, extra life gained",
+    "identityCorrelation": 1.0,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/fx-extra.wav",
+      "opus": "/sounds/bonus-v2/opus/fx-extra.opus",
+      "m4a": "/sounds/bonus-v2/m4a/fx-extra.m4a"
+    },
+    "bytes": {
+      "wav": 576078,
+      "opus": 44633,
+      "m4a": 49312
+    },
+    "sha256": {
+      "wav": "cf38f526cfb7998eb6f082f76b15b41ad2a43455cfc0995d61775e32419b2a53",
+      "opus": "469c9980e4d9b7672580a674dfd0f2af3c58f38143ee9c21fb16892cdaa4ba08",
+      "m4a": "38792752409118d281238916f509ff936bbd3bcd19ace06bead172a19a100b5c"
+    },
+    "playback": {
+      "gain": 0.5,
+      "maxDur": 1.7,
+      "rate": 0.8
+    }
+  },
+  {
+    "name": "fx-mark",
+    "durationSeconds": 2.0,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "RY0Iib8AqowVS9kHxlOl",
+    "prompt": "Two quick soft rising marker blips, gentle",
+    "identityCorrelation": 1.0,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/fx-mark.wav",
+      "opus": "/sounds/bonus-v2/opus/fx-mark.opus",
+      "m4a": "/sounds/bonus-v2/m4a/fx-mark.m4a"
+    },
+    "bytes": {
+      "wav": 384078,
+      "opus": 20608,
+      "m4a": 33415
+    },
+    "sha256": {
+      "wav": "66f73a5364745505c0c7d4abaa0f66985729f95919a4c861a8b775e3d090a937",
+      "opus": "b2b29e3d1c82425e6018835acf0f9747de4263419975d5a03e36a9314368f67f",
+      "m4a": "0dd92afd1e79d6dbe1789de5fed8221680d38a6fb2365c0594cac99ccd4456c4"
+    },
+    "playback": {
+      "gain": 0.5,
+      "maxDur": 1.0
+    }
+  },
+  {
+    "name": "fx-out",
+    "durationSeconds": 1.2,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "CZZmQE1e2iemez9gEda5",
+    "prompt": "Quick cartoon star explosion, snappy pop and a fast burst of sparkles scattering outward, very short",
+    "identityCorrelation": 1.0,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/fx-out.wav",
+      "opus": "/sounds/bonus-v2/opus/fx-out.opus",
+      "m4a": "/sounds/bonus-v2/m4a/fx-out.m4a"
+    },
+    "bytes": {
+      "wav": 230478,
+      "opus": 13729,
+      "m4a": 20363
+    },
+    "sha256": {
+      "wav": "7a3ee1f343c3fdee3d585d434157f8bce2744816e917fe1e572dbcd83d535941",
+      "opus": "56ce558ca35f275a6fde8e8011fad21aab98901dd629eab59e6583ecb6126e9f",
+      "m4a": "e06f1c387c25ac5ee3b2ba89c8326051a8089cee8e2c37a9294d3ed0dda77c1c"
+    },
+    "playback": {
+      "gain": 0.8,
+      "maxDur": 1.5
+    }
+  },
+  {
+    "name": "fx-save",
+    "durationSeconds": 2.0,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "HC0gmWDOEIu7ZCYb17GM",
+    "prompt": "Quick rescue zap with a low swell then a bright note, short",
+    "identityCorrelation": 1.0,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/fx-save.wav",
+      "opus": "/sounds/bonus-v2/opus/fx-save.opus",
+      "m4a": "/sounds/bonus-v2/m4a/fx-save.m4a"
+    },
+    "bytes": {
+      "wav": 384078,
+      "opus": 23977,
+      "m4a": 33189
+    },
+    "sha256": {
+      "wav": "80156ac66c6a1b9170aa4714dcd8afbe2dd4a79cc0580b4622ba781275ac3dd8",
+      "opus": "576a9151697d1ca24c2023a03cc7fcbbbaa0ce6b77a93ff56562495f5bfc904c",
+      "m4a": "8c7b24993138918ca34e061193f9e20c685d9a3c1ea122600982bb2695038a06"
+    },
+    "playback": {
+      "gain": 0.6,
+      "maxDur": 1.2
+    }
+  },
+  {
+    "name": "fx-shield",
+    "durationSeconds": 3.0,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "loop": false,
+    "source": "ElevenLabs website WAV 48kHz export; no local MP3 conversion",
+    "generationId": "m5qmPP7kDxxcNpzrNq4z",
+    "prompt": "Energy shield activating, a rising bright shimmering whoosh into a protective glow, short",
+    "identityCorrelation": 1.0,
+    "files": {
+      "wav": "/sounds/bonus-v2/wav/fx-shield.wav",
+      "opus": "/sounds/bonus-v2/opus/fx-shield.opus",
+      "m4a": "/sounds/bonus-v2/m4a/fx-shield.m4a"
+    },
+    "bytes": {
+      "wav": 576078,
+      "opus": 32795,
+      "m4a": 48853
+    },
+    "sha256": {
+      "wav": "a61761f9804daaf06dd926137a0c517fc8ea048fa6fa5b836f6e255e1b5fb8aa",
+      "opus": "03bad22509fc25749806cbe2534cda9d1eef07f91cc4f0a547570f8a4c667f98",
+      "m4a": "90ac611a94a645c568ae89b4730a64d35385e7d8fe8aea2076936547cb03d1e8"
+    },
+    "playback": {
+      "gain": 0.7,
+      "maxDur": 2.0
+    }
+  }
+]

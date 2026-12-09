@@ -1,0 +1,16 @@
+{
+  "repository": "Gamio-gg/originals-circle",
+  "commit": "4cf5fc89daf0634093d35c3e98921558439539be",
+  "files": {
+    "game-sounds.f90b723fbfbc589d.opus": "f90b723fbfbc589ddbcf92774dd643250f934df543cdc1d61424fd0b9a572ca5",
+    "game-sounds.86c13f128c29f39f.m4a": "86c13f128c29f39f3e88d4fd73fbb25edb1d1c193a2882246b7b3c804eb92cb9",
+    "loop-bgm_classic.c44e13f712d5e222.opus": "c44e13f712d5e22210d2420c78a3bc460fdd875ede7b6ac60a46285baad1afb7",
+    "loop-bgm_classic.cc214c3de0216bf3.m4a": "cc214c3de0216bf3db0a4b21f0ef80f10626b75967c877327aee29cf2ea231c0",
+    "loop-bgm_daredevil_2.1e9e19a70b568a4b.opus": "1e9e19a70b568a4b5ee6e5a23bba7d2cdcda935b41f912cc9d5506719990cecc",
+    "loop-bgm_daredevil_2.cb8ac6c99b9f820f.m4a": "cb8ac6c99b9f820fd911b2989665d65f0e6aff4873e03a3dc4b338689f23220b",
+    "test-big_win_1.adc6b8dbb6db30a9.opus": "adc6b8dbb6db30a9e4057a0d87f66a1cbdc54f3a311f1d0d356f0672366d2da5",
+    "test-big_win_1.8b152169fe0e820a.m4a": "8b152169fe0e820a566ef3de949a2589a6b80c5f2ed2e0e341e62b524e2da1df",
+    "test-big_win_2.4c04e2dc99f180d6.opus": "4c04e2dc99f180d6097be74fcea6ff4361b693e3498e350fd3d1fad6e9b8fded",
+    "test-big_win_2.1c32b8e41d40eb8b.m4a": "1c32b8e41d40eb8b6cfe1e2142d6dfa6dabdd3ceb07c1f8b8db008737d85b1db"
+  }
+}
