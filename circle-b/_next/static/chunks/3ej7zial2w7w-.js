@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,65332,t=>{"use strict";var e=t.i(8705);t.s(["StatusScreen",()=>e.S])},87398,t=>{"use strict";var e=t.i(69682),s=t.i(65332),i=t.i(96585);t.s(["default",0,function({namespace:t}){let r=(0,i.useTranslations)(t);return(0,e.jsx)(s.StatusScreen,{title:r("title")})}])}]);

@@ -1,0 +1,202 @@
+[
+ {
+  "name": "Circle Eyeball",
+  "active": false,
+  "season": "Halloween",
+  "type": "Circle Ball",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/qMnxWELJRII-eyeball.svg",
+  "file": "qMnxWELJRII-eyeball.svg"
+ },
+ {
+  "name": "Circle Embers",
+  "active": true,
+  "season": "",
+  "type": "Circle Background Daredevil Effect",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/KiVZfM_a3ns-daredevil-embers.json",
+  "file": "KiVZfM_a3ns-daredevil-embers.json"
+ },
+ {
+  "name": "Circle Petals",
+  "active": true,
+  "season": "",
+  "type": "Circle Background Classic Effect",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/zrB3ls3uDUU-classic-petals.json",
+  "file": "zrB3ls3uDUU-classic-petals.json"
+ },
+ {
+  "name": "Circle Classic Back Left",
+  "active": false,
+  "season": "",
+  "type": "Circle Background Classic Back Left",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/boNlwPLAd60-circle-classic-back-left.svg",
+  "file": "boNlwPLAd60-circle-classic-back-left.svg"
+ },
+ {
+  "name": "Circle Classic Back Right",
+  "active": false,
+  "season": "",
+  "type": "Circle Background Classic Back Right",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/Xy_FFJH-Kzs-circle-classic-back-right.svg",
+  "file": "Xy_FFJH-Kzs-circle-classic-back-right.svg"
+ },
+ {
+  "name": "Circle Daredevil Back Left",
+  "active": false,
+  "season": "",
+  "type": "Circle Background Daredevil Back Left",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/v_sqKi4dpEw-circle-daredevil-back-left.svg",
+  "file": "v_sqKi4dpEw-circle-daredevil-back-left.svg"
+ },
+ {
+  "name": "Circle Daredevil Back Right",
+  "active": false,
+  "season": "",
+  "type": "Circle Background Daredevil Back Right",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/CkaMB9jNsUM-circle-daredevil-back-right.svg",
+  "file": "CkaMB9jNsUM-circle-daredevil-back-right.svg"
+ },
+ {
+  "name": "Circle Classic Hills Left",
+  "active": false,
+  "season": "",
+  "type": "Circle Background Classic Left",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/yttHJPLj-sM-classic-hills-left.json",
+  "file": "yttHJPLj-sM-classic-hills-left.json"
+ },
+ {
+  "name": "Circle Daredevil Rocks Left",
+  "active": false,
+  "season": "",
+  "type": "Circle Background Daredevil Left",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/RDZ6X_XRN8A-daredevil-rocks-left.json",
+  "file": "RDZ6X_XRN8A-daredevil-rocks-left.json"
+ },
+ {
+  "name": "Circle Classic Hills Right",
+  "active": false,
+  "season": "",
+  "type": "Circle Background Classic Right",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/FhE2S1PG9Ik-classic-hills-right.json",
+  "file": "FhE2S1PG9Ik-classic-hills-right.json"
+ },
+ {
+  "name": "Circle Daredevil Rocks RIght",
+  "active": false,
+  "season": "",
+  "type": "Circle Background Daredevil Right",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/vlTScbNTmQA-daredevil-rocks-right.json",
+  "file": "vlTScbNTmQA-daredevil-rocks-right.json"
+ },
+ {
+  "name": "Circle Sandworm",
+  "active": false,
+  "season": "Halloween",
+  "type": "Circle Ring Centre",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/T8Fls7vxwSg-sand-worm.json",
+  "file": "T8Fls7vxwSg-sand-worm.json"
+ },
+ {
+  "name": "Circle Death Skull",
+  "active": true,
+  "season": "",
+  "type": "Circle Death Skull",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/E6MOu1X8tss-skull.svg",
+  "file": "E6MOu1X8tss-skull.svg"
+ },
+ {
+  "name": "Circle Daredevil Rocks Middle",
+  "active": true,
+  "season": "",
+  "type": "Circle Background Daredevil Middle",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/WnwZ6KrPH1E-daredevil-rocks-middle.svg",
+  "file": "WnwZ6KrPH1E-daredevil-rocks-middle.svg"
+ },
+ {
+  "name": "Circle Classic Hills Middle",
+  "active": true,
+  "season": "",
+  "type": "Circle Background Classic Middle",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/b0mY2Xl6Wcc-classic-hills-middle.svg",
+  "file": "b0mY2Xl6Wcc-classic-hills-middle.svg"
+ },
+ {
+  "name": "Christmas - Right part Daredevil",
+  "active": true,
+  "season": "Christmas",
+  "type": "Circle Background Daredevil Right",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/M10xjEfqyOc-Christmas%20-%20Right%20part%20Daredevil.json",
+  "file": "M10xjEfqyOc-Christmas---Right-part-Daredevil.json"
+ },
+ {
+  "name": "Christmas - Right part Classic",
+  "active": true,
+  "season": "Christmas",
+  "type": "Circle Background Classic Right",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/WSNivfy4f7U-Christmas%20-%20Right%20part%20Classic.json",
+  "file": "WSNivfy4f7U-Christmas---Right-part-Classic.json"
+ },
+ {
+  "name": "Christmas - Left part Daredevil",
+  "active": true,
+  "season": "Christmas",
+  "type": "Circle Background Daredevil Left",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/7_d8ZAdK2YU-Christmas%20-%20Left%20part%20Daredevil.json",
+  "file": "7_d8ZAdK2YU-Christmas---Left-part-Daredevil.json"
+ },
+ {
+  "name": "Christmas - Left part Classic",
+  "active": true,
+  "season": "Christmas",
+  "type": "Circle Background Classic Left",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/jzZPc-Tt0lg-Christmas%20-%20Left%20part%20Classic.json",
+  "file": "jzZPc-Tt0lg-Christmas---Left-part-Classic.json"
+ },
+ {
+  "name": "Right tree Daredevil",
+  "active": true,
+  "season": "Christmas",
+  "type": "Circle Background Daredevil Back Right",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/Pc5xGuWMbm0-Right%20trees.svg",
+  "file": "Pc5xGuWMbm0-Right-trees.svg"
+ },
+ {
+  "name": "Left trees Daredevil",
+  "active": true,
+  "season": "Christmas",
+  "type": "Circle Background Daredevil Back Left",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/Dd_Jk0uUDoM-Left%20trees.svg",
+  "file": "Dd_Jk0uUDoM-Left-trees.svg"
+ },
+ {
+  "name": "Left trees Classic",
+  "active": true,
+  "season": "Christmas",
+  "type": "Circle Background Classic Back Left",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/7O2B7B6gRaA-Left%20trees.svg",
+  "file": "7O2B7B6gRaA-Left-trees.svg"
+ },
+ {
+  "name": "Christmass Circle Petals (empty)",
+  "active": true,
+  "season": "Christmas",
+  "type": "Circle Background Classic Effect",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/ZeeE3XXC9ec-prazan.svg",
+  "file": "ZeeE3XXC9ec-prazan.svg"
+ },
+ {
+  "name": "Right trees Classic",
+  "active": true,
+  "season": "Christmas",
+  "type": "Circle Background Classic Back Right",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/jy32W0Tkj_w-Right%20trees.svg",
+  "file": "jy32W0Tkj_w-Right-trees.svg"
+ },
+ {
+  "name": "Circle Embers (copy)",
+  "active": true,
+  "season": "Christmas",
+  "type": "Circle Background Daredevil Effect",
+  "url": "https://originals-rgs-prod-items.s3.eu-central-1.amazonaws.com/fw9YILyA-oE-prazan.svg",
+  "file": "fw9YILyA-oE-prazan.svg"
+ }
+]

@@ -1,0 +1,23 @@
+{
+  "ring": "daredevil",
+  "filename": "table-v1.a8ae97507bea525a.bin",
+  "format": 1,
+  "slots": 2784,
+  "degrees": 360,
+  "rtp": 0.9699999999999999,
+  "lossRate": 0.45,
+  "winRate": 0.2314000000000001,
+  "fingerprint": "{\"speed\":480,\"gravity\":245,\"curve\":0,\"spin\":7.5,\"maxHits\":20,\"rebounce\":{\"enabled\":true,\"durationMs\":400,\"speedMultiplier\":1.8,\"randomTurnDeg\":42},\"primes\":[2,3],\"keyScale\":128,\"maxWin\":\"unbounded\",\"minPrize\":0,\"stepsPerDegree\":8,\"ringDegrees\":360,\"zones\":[[-32768,20],[null,25],[128,56],[0,23.999999999999982],[129,30.000000000000018],[-32768,19.99999999999998],[-128,45.00000000000002],[0,23.999999999999982],[1,45],[-256,30.000000000000018],[0,24.000000000000032],[257,16.99999999999996]]}",
+  "tableId": "b0b53d6512c15bcc",
+  "prizeCount": 86,
+  "lossSentinel": -13890,
+  "directionPoolSize": 10000000,
+  "checkSamples": 256,
+  "builtWith": {
+    "K": 10000000,
+    "variants": 32,
+    "searchedUpTo": 254750000,
+    "paytable": "daredevil-niki-rebounce",
+    "maxPathPeak": 10000
+  }
+}

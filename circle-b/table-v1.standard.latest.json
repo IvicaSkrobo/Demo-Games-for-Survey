@@ -1,0 +1,23 @@
+{
+  "ring": "standard",
+  "filename": "table-v1.caab809b5172f7df.bin",
+  "format": 1,
+  "slots": 3200,
+  "degrees": 360,
+  "rtp": 0.97,
+  "lossRate": 0,
+  "winRate": 0.32439999999999997,
+  "fingerprint": "{\"speed\":480,\"gravity\":245,\"curve\":0,\"spin\":7.5,\"maxHits\":20,\"rebounce\":{\"enabled\":true,\"durationMs\":400,\"speedMultiplier\":1.8,\"randomTurnDeg\":42},\"primes\":[2,3],\"keyScale\":128,\"maxWin\":\"unbounded\",\"minPrize\":0,\"stepsPerDegree\":8,\"ringDegrees\":360,\"zones\":[[null,29.999999999999996],[2,31],[-128,67],[128,60.00000000000001],[0,49.99999999999999],[-256,72],[1,49.99999999999999]]}",
+  "tableId": "2aa67950eb704540",
+  "prizeCount": 100,
+  "lossSentinel": -13890,
+  "directionPoolSize": 10000000,
+  "checkSamples": 256,
+  "builtWith": {
+    "K": 10000000,
+    "variants": 32,
+    "searchedUpTo": 10000000,
+    "paytable": "standard-matej-rebounce",
+    "maxPathPeak": 10000
+  }
+}

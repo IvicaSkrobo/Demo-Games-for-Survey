@@ -1,0 +1,282 @@
+{
+ "gameSlug": "circle-b",
+ "version": "1.0.0",
+ "playMode": "singleplayer",
+ "status": "enabled",
+ "gameMechanics": [
+  {
+   "type": "bet-limits",
+   "visibility": "PUBLIC",
+   "attributes": {
+    "brands": {
+     "napoleoncasino": {
+      "BE": {
+       "EUR": {
+        "minBet": 20,
+        "maxBet": 150000,
+        "maxWin": 58320000,
+        "defaultBet": 100,
+        "step": {
+         "low": 10,
+         "high": 100
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "season",
+   "visibility": "PUBLIC",
+   "attributes": {
+    "active": "christmas"
+   }
+  },
+  {
+   "type": "assets",
+   "visibility": "PUBLIC",
+   "attributes": {
+    "brands": {
+     "default": {
+      "Circle Ball": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/qMnxWELJRII-eyeball.svg",
+         "active": false,
+         "season": "halloween",
+         "format": "svg",
+         "name": "Circle Eyeball"
+        }
+       ]
+      },
+      "Circle Background Daredevil Effect": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/KiVZfM_a3ns-daredevil-embers.json",
+         "active": true,
+         "season": null,
+         "format": "lottie",
+         "name": "Circle Embers"
+        },
+        {
+         "url": "__BASE__/admin-assets/fw9YILyA-oE-prazan.svg",
+         "active": true,
+         "season": "christmas",
+         "format": "svg",
+         "name": "Circle Embers (copy)"
+        }
+       ]
+      },
+      "Circle Background Classic Effect": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/zrB3ls3uDUU-classic-petals.json",
+         "active": true,
+         "season": null,
+         "format": "lottie",
+         "name": "Circle Petals"
+        },
+        {
+         "url": "__BASE__/admin-assets/ZeeE3XXC9ec-prazan.svg",
+         "active": true,
+         "season": "christmas",
+         "format": "svg",
+         "name": "Christmass Circle Petals (empty)"
+        }
+       ]
+      },
+      "Circle Background Classic Back Left": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/boNlwPLAd60-circle-classic-back-left.svg",
+         "active": false,
+         "season": null,
+         "format": "svg",
+         "name": "Circle Classic Back Left"
+        },
+        {
+         "url": "__BASE__/admin-assets/7O2B7B6gRaA-Left-trees.svg",
+         "active": true,
+         "season": "christmas",
+         "format": "svg",
+         "name": "Left trees Classic"
+        }
+       ]
+      },
+      "Circle Background Classic Back Right": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/Xy_FFJH-Kzs-circle-classic-back-right.svg",
+         "active": false,
+         "season": null,
+         "format": "svg",
+         "name": "Circle Classic Back Right"
+        },
+        {
+         "url": "__BASE__/admin-assets/jy32W0Tkj_w-Right-trees.svg",
+         "active": true,
+         "season": "christmas",
+         "format": "svg",
+         "name": "Right trees Classic"
+        }
+       ]
+      },
+      "Circle Background Daredevil Back Left": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/v_sqKi4dpEw-circle-daredevil-back-left.svg",
+         "active": false,
+         "season": null,
+         "format": "svg",
+         "name": "Circle Daredevil Back Left"
+        },
+        {
+         "url": "__BASE__/admin-assets/Dd_Jk0uUDoM-Left-trees.svg",
+         "active": true,
+         "season": "christmas",
+         "format": "svg",
+         "name": "Left trees Daredevil"
+        }
+       ]
+      },
+      "Circle Background Daredevil Back Right": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/CkaMB9jNsUM-circle-daredevil-back-right.svg",
+         "active": false,
+         "season": null,
+         "format": "svg",
+         "name": "Circle Daredevil Back Right"
+        },
+        {
+         "url": "__BASE__/admin-assets/Pc5xGuWMbm0-Right-trees.svg",
+         "active": true,
+         "season": "christmas",
+         "format": "svg",
+         "name": "Right tree Daredevil"
+        }
+       ]
+      },
+      "Circle Background Classic Left": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/yttHJPLj-sM-classic-hills-left.json",
+         "active": false,
+         "season": null,
+         "format": "lottie",
+         "name": "Circle Classic Hills Left"
+        },
+        {
+         "url": "__BASE__/admin-assets/jzZPc-Tt0lg-Christmas---Left-part-Classic.json",
+         "active": true,
+         "season": "christmas",
+         "format": "lottie",
+         "name": "Christmas - Left part Classic"
+        }
+       ]
+      },
+      "Circle Background Daredevil Left": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/RDZ6X_XRN8A-daredevil-rocks-left.json",
+         "active": false,
+         "season": null,
+         "format": "lottie",
+         "name": "Circle Daredevil Rocks Left"
+        },
+        {
+         "url": "__BASE__/admin-assets/7_d8ZAdK2YU-Christmas---Left-part-Daredevil.json",
+         "active": true,
+         "season": "christmas",
+         "format": "lottie",
+         "name": "Christmas - Left part Daredevil"
+        }
+       ]
+      },
+      "Circle Background Classic Right": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/FhE2S1PG9Ik-classic-hills-right.json",
+         "active": false,
+         "season": null,
+         "format": "lottie",
+         "name": "Circle Classic Hills Right"
+        },
+        {
+         "url": "__BASE__/admin-assets/WSNivfy4f7U-Christmas---Right-part-Classic.json",
+         "active": true,
+         "season": "christmas",
+         "format": "lottie",
+         "name": "Christmas - Right part Classic"
+        }
+       ]
+      },
+      "Circle Background Daredevil Right": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/vlTScbNTmQA-daredevil-rocks-right.json",
+         "active": false,
+         "season": null,
+         "format": "lottie",
+         "name": "Circle Daredevil Rocks RIght"
+        },
+        {
+         "url": "__BASE__/admin-assets/M10xjEfqyOc-Christmas---Right-part-Daredevil.json",
+         "active": true,
+         "season": "christmas",
+         "format": "lottie",
+         "name": "Christmas - Right part Daredevil"
+        }
+       ]
+      },
+      "Circle Ring Centre": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/T8Fls7vxwSg-sand-worm.json",
+         "active": false,
+         "season": "halloween",
+         "format": "lottie",
+         "name": "Circle Sandworm"
+        }
+       ]
+      },
+      "Circle Death Skull": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/E6MOu1X8tss-skull.svg",
+         "active": true,
+         "season": null,
+         "format": "svg",
+         "name": "Circle Death Skull"
+        }
+       ]
+      },
+      "Circle Background Daredevil Middle": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/WnwZ6KrPH1E-daredevil-rocks-middle.svg",
+         "active": true,
+         "season": null,
+         "format": "svg",
+         "name": "Circle Daredevil Rocks Middle"
+        }
+       ]
+      },
+      "Circle Background Classic Middle": {
+       "default": [
+        {
+         "url": "__BASE__/admin-assets/b0mY2Xl6Wcc-classic-hills-middle.svg",
+         "active": true,
+         "season": null,
+         "format": "svg",
+         "name": "Circle Classic Hills Middle"
+        }
+       ]
+      }
+     }
+    }
+   }
+  }
+ ]
+}
