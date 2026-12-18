@@ -1,0 +1,108 @@
+.slot-app.slot-app--theme-ai-slot-1-default {
+  --orbit-label: #d7c6f4;
+  --orbit-panel: linear-gradient(180deg, #26173d, #160f27);
+  --orbit-rim: #7858a577;
+  isolation: isolate;
+}
+
+.slot-app--theme-ai-slot-1-default .slot-pb-logo img {
+  filter: drop-shadow(0 5px 10px #0a0318e0) drop-shadow(0 0 15px #ae63e82b);
+}
+
+/* The curve starts at the spin row, below the live win display. The bands
+   grid owns the row height, including when bonus text needs more room. */
+.slot-app--theme-ai-slot-1-default.slot-app--style-bands.slot-app--pb-under:not(.slot-app--wide):not(.slot-app--bonus-entry)::before {
+  content: "";
+  position: absolute;
+  grid-column: 1;
+  grid-row: 7 / -1;
+  inset: clamp(2px, 1dvh, 10px) 0 calc(-1 * var(--pb-pad-bottom, 0px));
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 50% 50% 0 0 / clamp(14px, 4dvh, 40px) clamp(14px, 4dvh, 40px) 0 0;
+  border-top: 1px solid #ac8dddaa;
+  background:
+    radial-gradient(ellipse at 50% 0%, #59338076 0%, transparent 69%),
+    linear-gradient(180deg, #211435 0%, #150e25 70%, #110b1f 100%);
+  box-shadow: inset 0 6px 24px #a76bff17, 0 -7px 26px #8f4bca23;
+}
+
+body:has(.slot-portrait-scene) .slot-app--theme-ai-slot-1-default.slot-app--style-bands.slot-app--pb-under:not(.slot-app--wide)::before {
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, transparent, #170d2033 38%, #110b1f8c);
+  box-shadow: none;
+}
+
+.slot-app--theme-ai-slot-1-default :is(.slot-pb-win-label, .slot-pb-bet-label, .slot-pb-balance-label) {
+  color: var(--orbit-label);
+  letter-spacing: .075em;
+}
+
+.slot-app--theme-ai-slot-1-default .slot-pb-spin {
+  color: #052d42;
+  background: radial-gradient(circle at 50% 30%, #b6fcff, #4ee5ef 56%, #319cbc);
+  box-shadow: 0 0 0 1px #defbff, 0 0 0 4px #4484a479, 0 5px 19px #02061a9e,
+    inset 0 -5px 10px #0b567f5e;
+}
+
+.slot-app.slot-app--theme-ai-slot-1-default .slot-pb-spin[data-icon="spin"]:has(> .slot-pb-spin-hint:not(:empty)) > svg {
+  left: 25%;
+  top: 10%;
+  width: 50%;
+  height: 50%;
+  opacity: 1;
+}
+
+.slot-app--theme-ai-slot-1-default .slot-pb-spin-hint {
+  inset: 58% 3% auto;
+  transform: none;
+  color: #062b40;
+  font-size: clamp(10px, calc(var(--pb-spin) * .102), 13px);
+  text-shadow: none;
+  text-wrap: balance;
+}
+
+.slot-app--theme-ai-slot-1-default :is(.slot-pb-bet-pill, .slot-pb-round),
+.slot-app--theme-ai-slot-1-default.slot-app--hud-footer-panel .slot-pb-footer-panel {
+  background: var(--orbit-panel);
+  box-shadow: inset 0 0 0 1px var(--orbit-rim), 0 3px 9px #08041369;
+}
+
+.slot-app--theme-ai-slot-1-default .slot-pb-round {
+  --pb-icon: #c19bff;
+  border-radius: 50%;
+  color: #e8d9ff;
+}
+
+.slot-app--theme-ai-slot-1-default .slot-pb-round > svg {
+  display: block;
+  width: 69%;
+  height: 69%;
+  margin: auto;
+}
+
+.slot-app--theme-ai-slot-1-default .slot-pb-round:is(.is-active, [data-state="on"], [aria-pressed="true"]) {
+  --pb-icon: #87f4ff;
+  color: #b6faff;
+  box-shadow: inset 0 0 0 1px #87f4ffb0, 0 0 12px #72eaff5c;
+}
+
+.slot-app--theme-ai-slot-1-default .slot-pb-icon {
+  color: #ecddff;
+}
+
+.slot-app--theme-ai-slot-1-default :is(.slot-pb-round, .slot-pb-spin, .slot-pb-bet-btn, .slot-pb-icon):focus-visible {
+  outline: 2px solid #a6f8ff;
+  outline-offset: -3px;
+}
+
+/* Keep the preview's replay shortcut clear of the turbo button on phones. */
+@media (max-width: 430px) {
+  body:has(.slot-app--theme-ai-slot-1-default) .slot-tt-tab--win {
+    width: 64px;
+    padding-inline: 4px;
+    font-size: 11px;
+    text-wrap: balance;
+  }
+}

@@ -179,6 +179,14 @@
       "section": "Card games",
       "owner": "Borna",
       "source": "game-discovery/prototypes/2026-11-streak-blackjack"
+    },
+    {
+      "path": "wild-orbit/",
+      "title": "Wild Orbit 0.2",
+      "sub": "A demo space slot with expanding UFO Wilds and Twisting Nether Free Spins.",
+      "hidden": true,
+      "source": "game-discovery/prototypes/2026-12-wild-orbit",
+      "section": "In progress"
     }
   ],
   "sectionRules": [
