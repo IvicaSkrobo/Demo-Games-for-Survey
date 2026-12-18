@@ -63,7 +63,13 @@
         fit();
       }
 
-      buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.size)));
+      buttons.forEach(button => button.addEventListener('click', () => {
+        const mode = button.dataset.size;
+        select(mode);
+        const link = new URL(location.href);
+        link.searchParams.set('view', mode);
+        history.replaceState(null, '', link);
+      }));
       new ResizeObserver(fit).observe(area);
       select(new URLSearchParams(location.search).get('view') === 'pc' ? 'pc' : 'mobile');
 
