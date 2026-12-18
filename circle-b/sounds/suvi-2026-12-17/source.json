@@ -1,0 +1,60 @@
+{
+  "folder": "https://drive.google.com/drive/folders/1I9XobfrObxrOmyt7L3sUSc1hvEk8zGEm",
+  "delivery": "2026-12-17",
+  "files": [
+    {
+      "source": "Star Ball Out.wav",
+      "file": "star-ball-out.wav",
+      "durationSeconds": 1.2135416666666667,
+      "sha256": "061034a3643e11ce0ec9e843a258b374af8585ca6cd1363ca01df5bfc4ed64aa"
+    },
+    {
+      "source": "Star Shield.wav",
+      "file": "star-shield.wav",
+      "durationSeconds": 5.010416666666667,
+      "sha256": "f29064c2921f0c6116003a2b016914cef56840c120593bbb22ce0f59c5fcc51b"
+    },
+    {
+      "source": "Star First Apear.wav",
+      "file": "star-first-apear.wav",
+      "durationSeconds": 1.6510416666666667,
+      "sha256": "ad374dc7c2c4ed0b2b34c0873fac770645c41eedac28b56e7ea98028e0f49473"
+    },
+    {
+      "source": "Star Empty Arc hit.wav",
+      "file": "star-empty-arc-hit.wav",
+      "durationSeconds": 0.2916666666666667,
+      "sha256": "5c470aad6451b8eb69a1af7815e517c1998e8c4fbcac8dff90e15f133415c258"
+    },
+    {
+      "source": "Star Arc Hit.wav",
+      "file": "star-arc-hit.wav",
+      "durationSeconds": 0.625,
+      "sha256": "5d791b3075db3c640d62bf7bf75f45d486506f0d05ef82c80b1cad1e0aa0173f"
+    },
+    {
+      "source": "Star Shield Expire.wav",
+      "file": "star-shield-expire.wav",
+      "durationSeconds": 1.5729166666666667,
+      "sha256": "f8fa92875092a82630edd07ef675f08bd331c4193147e9dbdec5418635f86362"
+    },
+    {
+      "source": "Star Flight.wav",
+      "file": "star-flight.wav",
+      "durationSeconds": 3.5833333333333335,
+      "sha256": "b328df92f7fd6934a8c10a999cb1b0db4dec61e45a806bc58d8bb0081ebe1dae"
+    },
+    {
+      "source": "Star Clear.wav",
+      "file": "star-clear.wav",
+      "durationSeconds": 2.375,
+      "sha256": "8d863ccb69b779c039b88acccc77073bea4ed78997306f46caf31257b22cb0bf"
+    },
+    {
+      "source": "Star BGM Loop.wav",
+      "file": "star-bgm-loop.wav",
+      "durationSeconds": 32.0,
+      "sha256": "0b7f140057922487f3d3aa51ef971ca75f5072ece1cb51d911587e5497f587e5"
+    }
+  ]
+}
