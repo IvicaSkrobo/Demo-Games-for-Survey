@@ -30,7 +30,7 @@
           <button type="button" data-size="mobile" aria-pressed="true">Mobile</button>
           <button type="button" data-size="pc" aria-pressed="false">PC</button>
         </div>
-        <output aria-live="polite">390 × 844</output>
+        <output aria-live="polite"></output>
       </div>
     </header>
     <main>
@@ -39,33 +39,38 @@
       </div>
     </main>
     <script>
-      const sizes = { mobile: { width: 390, height: 844 }, pc: { width: 1366, height: 768 } };
+      const orientation = matchMedia("(orientation: portrait)");
       const area = document.querySelector('main');
       const screen = document.querySelector('#screen');
       const player = screen.querySelector('iframe');
       const themeStyles = new URL('./wild-orbit-ui.css', location.href);
       const readout = document.querySelector('output');
       const buttons = document.querySelectorAll('button[data-size]');
-      let size = sizes.mobile;
+      const requested = new URLSearchParams(location.search).get('view');
+      let selected = requested === 'pc' || requested === 'mobile' ? requested : null;
 
       function fit() {
-        const { width, height } = size;
-        const scale = Math.min(area.clientWidth / width, area.clientHeight / height);
-        // Give the player the fitted viewport so it redraws its canvas at the displayed size.
-        screen.style.width = `${Math.floor(width * scale)}px`;
-        screen.style.height = `${Math.floor(height * scale)}px`;
-      }
-
-      function select(mode) {
-        size = sizes[mode];
-        readout.value = `${size.width} × ${size.height}`;
+        const mode = selected ?? (orientation.matches ? 'mobile' : 'pc');
+        let width = area.clientWidth;
+        let height = area.clientHeight;
+        if (mode === 'mobile' && !orientation.matches) width = Math.min(width, Math.round(height * .62));
+        if (mode === 'pc' && orientation.matches) height = Math.min(height, Math.round(width * 768 / 1366));
+        screen.style.width = `${width}px`;
+        screen.style.height = `${height}px`;
+        readout.value = `${width} × ${height}`;
         buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.size === mode)));
-        fit();
       }
 
-      buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.size)));
+      buttons.forEach(button => button.addEventListener('click', () => {
+        selected = button.dataset.size;
+        const link = new URL(location.href);
+        link.searchParams.set('view', selected);
+        history.replaceState(null, '', link);
+        fit();
+      }));
       new ResizeObserver(fit).observe(area);
-      select(new URLSearchParams(location.search).get('view') === 'pc' ? 'pc' : 'mobile');
+      orientation.addEventListener('change', fit);
+      fit();
 
       // The harness can replace build/index.html when it stages a new player.
       player.addEventListener('load', () => {
