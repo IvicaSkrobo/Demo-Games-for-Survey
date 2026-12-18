@@ -187,6 +187,14 @@
       "hidden": true,
       "source": "game-discovery/prototypes/2026-12-wild-orbit",
       "section": "In progress"
+    },
+    {
+      "path": "wild-orbit-test/",
+      "title": "Wild Orbit 0.2 QA",
+      "sub": "Browser demo with forced outcomes and replay controls for testing.",
+      "hidden": true,
+      "source": "game-discovery/prototypes/2026-12-wild-orbit-qa",
+      "section": "In progress"
     }
   ],
   "sectionRules": [
