@@ -106,3 +106,11 @@ body:has(.slot-portrait-scene) .slot-app--theme-ai-slot-1-default.slot-app--styl
     text-wrap: balance;
   }
 }
+
+
+/* Preserve space around the title, ellipse and UFO in the portrait header. */
+@media (orientation: portrait) {
+  .slot-app--theme-ai-slot-1-default:not(.slot-app--wide) .slot-pb-top .slot-pb-logo {
+    max-width: 82%;
+  }
+}

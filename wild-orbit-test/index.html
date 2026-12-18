@@ -43,7 +43,7 @@
       const area = document.querySelector('main');
       const screen = document.querySelector('#screen');
       const player = screen.querySelector('iframe');
-      const themeStyles = new URL('./wild-orbit-ui.css', location.href);
+      const themeStyles = new URL('./wild-orbit-ui.css?v=portrait-logo', location.href);
       const readout = document.querySelector('output');
       const buttons = document.querySelectorAll('button[data-size]');
       const requested = new URLSearchParams(location.search).get('view');
