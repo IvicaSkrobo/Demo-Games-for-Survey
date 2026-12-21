@@ -2,4 +2,4 @@
 :HL["/Demo-Games-for-Survey/circle-b/_next/static/chunks/1phdqmz5f6jq7.css","style"]
 :HC["/",""]
 :HL["/Demo-Games-for-Survey/circle-b/_next/static/chunks/0vo_5onv-jond.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"locale","param":{"type":"d","key":"en-GB","siblings":[]},"prefetchHints":4144,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}}}},"staleTime":300,"buildId":"HTPB4kLUPFiZ69Q0PXluX"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"locale","param":{"type":"d","key":"en-GB","siblings":[]},"prefetchHints":4144,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}}}},"staleTime":300,"buildId":"KbcsQ8fJVYV5syktzhzwh"}
