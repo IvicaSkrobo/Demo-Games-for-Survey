@@ -1,5 +1,5 @@
 :HL["/Demo-Games-for-Survey/circle-b/_next/static/chunks/0h9cee-a62cbe.css","style"]
-:HL["/Demo-Games-for-Survey/circle-b/_next/static/chunks/1phdqmz5f6jq7.css","style"]
+:HL["/Demo-Games-for-Survey/circle-b/_next/static/chunks/400u-gcynqgy6.css","style"]
 :HC["/",""]
-:HL["/Demo-Games-for-Survey/circle-b/_next/static/chunks/0vo_5onv-jond.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"locale","param":{"type":"d","key":"el-GR","siblings":[]},"prefetchHints":4144,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}}}},"staleTime":300,"buildId":"RjhvTVTBH_cSw-7o_PcNO"}
+:HL["/Demo-Games-for-Survey/circle-b/_next/static/chunks/3yoxf-2__now4.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"locale","param":{"type":"d","key":"el-GR","siblings":[]},"prefetchHints":4144,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}}}},"staleTime":300,"buildId":"q7qse-6aeINizLPbIpFSF"}
