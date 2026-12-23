@@ -55,6 +55,20 @@
       "file": "star-bgm-loop.wav",
       "durationSeconds": 32.0,
       "sha256": "0b7f140057922487f3d3aa51ef971ca75f5072ece1cb51d911587e5497f587e5"
+    },
+    {
+      "source": "Star Collector Up.wav",
+      "file": "star-collector-up.wav",
+      "delivery": "2026-12-22",
+      "durationSeconds": 2.234375,
+      "sha256": "61d107f1d4c7db1b8693bc97f476e851010c5dbc69fa07b5d6e71a561abfde5d"
+    },
+    {
+      "source": "Star Bonus Win.wav",
+      "file": "star-bonus-win.wav",
+      "delivery": "2026-12-22",
+      "durationSeconds": 2.776041666666667,
+      "sha256": "5d724c35c83d5d6bd6c5f1d68a2e165d6e0d2eab8ce32c562c430508446900a0"
     }
   ]
 }

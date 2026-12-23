@@ -1,4 +1,4 @@
-# Local audio review — Suvi delivery, 17 December 2026
+# Local audio review — Suvi deliveries, 17 and 22 December 2026
 
 Original WAV files downloaded from the user-supplied Star Sounds folder. `source.json`
 records source names, durations and SHA256 hashes. No audio has been generated or edited.
@@ -15,10 +15,12 @@ tail cuts; final loudness is for listening review. The game/host mute remains au
 - Star Shield Expire: shield expiry
 - Star Ball Out: star lost
 - Star Clear: whole circle cleared, provisional mapping requested by Ivica
+- Star Collector Up (22 December): Collector climbing a stage; silent when a bonus starts
+- Star Bonus Win (22 December): the finale's count-up
 - Star BGM Loop: bonus-only looping music; the previous version had no bonus BGM
 
-Star Save, collector stage-up, finale and all other undelivered sounds retain their
-existing recordings. No replacement for collector stage-up was supplied, so its existing
-Niki-preferred cue can be auditioned but has no invented New alternative.
+Star Save, the shield hum and all other undelivered sounds retain their existing
+recordings. Split, Extra Star, Death and Black Hole have no recordings of their own and
+reuse existing cues.
 
 These changes are for CircleGame's local `vanja/` copy, not Gamio-gg/originals-circle.

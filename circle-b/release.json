@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/IvicaSkrobo/CircleGame",
-  "source_commit": "506616d305fc1e8290080362e0a75efb8d60e038",
+  "source_commit": "9e6a4297fb4ca7e53b1d4aea524b62856a71a4e5",
   "upstream_comparison": {
     "repository": "Gamio-gg/originals-circle",
     "branch": "dev",
@@ -9,8 +9,8 @@
   "rules_id": "local-stars-357-zero-gravity-v1",
   "reference": "offline play-money prototype; final outcome pool and RTP pending Matej approval",
   "tests": {
-    "passed": 1529,
-    "total": 1534,
+    "passed": 1510,
+    "total": 1515,
     "remaining_known_pool_backend_failures": 5
   }
 }
